@@ -1,0 +1,1832 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Swatantra & Divyanshi — Shubh Vivah | 9th February 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --maroon: #68121e;
+      --maroon-dark: #3d070f;
+      --saffron: #d96b1f;
+      --gold: #c99a45;
+      --gold-light: #f0d390;
+      --cream: #fcf7ee;
+      --cream-alt: #f5ebd9;
+      --text-dark: #2c1b16;
+      --text-muted: #665048;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background-color: var(--cream);
+      color: var(--text-dark);
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .serif {
+      font-family: 'Cormorant Garamond', serif;
+    }
+
+    .royal-font {
+      font-family: 'Cinzel', serif;
+      letter-spacing: 2px;
+    }
+
+    /* Navigation */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      background: rgba(61, 7, 15, 0.95);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid rgba(201, 154, 69, 0.4);
+      padding: 0.8rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .nav-brand {
+      font-family: 'Cinzel', serif;
+      color: var(--gold-light);
+      font-size: 1.15rem;
+      font-weight: 600;
+      text-decoration: none;
+      letter-spacing: 2px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.4rem;
+      list-style: none;
+      align-items: center;
+    }
+
+    .nav-links a {
+      color: #f8efe0;
+      text-decoration: none;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      transition: color 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold-light);
+    }
+
+    /* Clean Floating Play / Pause Music Button */
+    .music-pill {
+      position: fixed;
+      bottom: 1.2rem;
+      right: 1.2rem;
+      z-index: 1500;
+      background: rgba(61, 7, 15, 0.95);
+      border: 1.5px solid var(--gold);
+      color: var(--gold-light);
+      padding: 0.5rem 1rem 0.5rem 0.55rem;
+      border-radius: 50px;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.45);
+      cursor: pointer;
+      font-family: 'Cinzel', serif;
+      font-size: 0.78rem;
+      letter-spacing: 1px;
+      transition: transform 0.2s;
+    }
+
+    .music-pill:hover {
+      transform: translateY(-2px);
+    }
+
+    .music-pill-icon {
+      background: var(--gold);
+      color: #2b050b;
+      border-radius: 50%;
+      width: 30px;
+      height: 30px;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.85rem;
+    }
+
+    /* Hero Section */
+    .hero {
+      min-height: 100vh;
+      background: radial-gradient(circle at center, rgba(104, 18, 30, 0.8), rgba(38, 4, 9, 0.95)),
+        url('https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: #fff;
+      padding: 6.5rem 1.5rem 4.5rem;
+      position: relative;
+    }
+
+    .hero-frame {
+      border: 1.5px solid rgba(240, 211, 144, 0.55);
+      padding: 2.75rem 2rem;
+      max-width: 800px;
+      width: 100%;
+      position: relative;
+      background: rgba(45, 6, 12, 0.55);
+      backdrop-filter: blur(4px);
+    }
+
+    .hero-frame::before {
+      content: '';
+      position: absolute;
+      inset: 8px;
+      border: 1px solid rgba(240, 211, 144, 0.3);
+      pointer-events: none;
+    }
+
+    .invocation {
+      color: var(--gold-light);
+      font-size: 1rem;
+      letter-spacing: 3px;
+      margin-bottom: 0.75rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.8rem, 6.5vw, 5rem);
+      font-weight: 600;
+      color: #fffaf0;
+      line-height: 1.1;
+      margin-bottom: 0.5rem;
+    }
+
+    .hero h1 span {
+      color: var(--gold-light);
+      font-style: italic;
+      font-weight: 400;
+      display: inline-block;
+      margin: 0 0.35rem;
+    }
+
+    .hero-subtitle {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.4rem;
+      font-style: italic;
+      color: #f6e6c8;
+      margin-bottom: 1.4rem;
+    }
+
+    .hero-date-badge {
+      display: inline-block;
+      border-top: 1px solid var(--gold);
+      border-bottom: 1px solid var(--gold);
+      padding: 0.55rem 1.8rem;
+      font-family: 'Cinzel', serif;
+      font-size: 1rem;
+      letter-spacing: 2.5px;
+      color: var(--gold-light);
+      margin-bottom: 1.8rem;
+    }
+
+    /* Countdown */
+    .countdown-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(66px, 92px));
+      gap: 0.8rem;
+      justify-content: center;
+      margin-top: 0.4rem;
+    }
+
+    .countdown-box {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(240, 211, 144, 0.38);
+      padding: 0.8rem 0.4rem;
+    }
+
+    .countdown-num {
+      font-family: 'Cinzel', serif;
+      font-size: 1.7rem;
+      font-weight: 700;
+      color: var(--gold-light);
+      display: block;
+      line-height: 1.2;
+    }
+
+    .countdown-label {
+      font-size: 0.64rem;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: #e8d8bc;
+    }
+
+    .hero-actions {
+      margin-top: 2.1rem;
+      display: flex;
+      gap: 0.9rem;
+      justify-content: center;
+      flex-wrap: wrap;
+      position: relative;
+      z-index: 2;
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, #e0b35c, #b5822a);
+      color: #24050b;
+      border: none;
+      padding: 0.85rem 1.65rem;
+      font-family: 'Cinzel', serif;
+      font-weight: 700;
+      font-size: 0.82rem;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      cursor: pointer;
+      border-radius: 3px;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+      transition: transform 0.2s;
+      text-decoration: none;
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-outline-gold {
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--gold-light);
+      border: 1px solid var(--gold);
+      padding: 0.85rem 1.65rem;
+      font-family: 'Cinzel', serif;
+      font-weight: 600;
+      font-size: 0.82rem;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      cursor: pointer;
+      border-radius: 3px;
+      text-decoration: none;
+    }
+
+    /* Sections General */
+    section {
+      padding: 5rem 1.5rem;
+    }
+
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 3.2rem;
+    }
+
+    .section-tag {
+      color: var(--saffron);
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      display: block;
+      margin-bottom: 0.4rem;
+    }
+
+    .section-title {
+      font-size: clamp(2.1rem, 4vw, 3rem);
+      color: var(--maroon);
+      font-weight: 700;
+    }
+
+    .divider {
+      width: 90px;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      margin: 0.9rem auto 0;
+    }
+
+    /* Couple & Family Blessings */
+    .couple-section {
+      background: var(--cream);
+    }
+
+    .couple-grid {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      gap: 2.25rem;
+      align-items: center;
+    }
+
+    .person-card {
+      background: #fff;
+      border: 1px solid rgba(201, 154, 69, 0.45);
+      padding: 2.5rem 2rem;
+      text-align: center;
+      box-shadow: 0 12px 35px rgba(104, 18, 30, 0.06);
+    }
+
+    .person-role {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 2.5px;
+      color: var(--saffron);
+      font-weight: 600;
+    }
+
+    .person-name {
+      font-size: 2.4rem;
+      color: var(--maroon);
+      margin: 0.35rem 0 1.1rem;
+      font-weight: 700;
+    }
+
+    .lineage-block {
+      margin-top: 0.85rem;
+      padding-top: 0.85rem;
+      border-top: 1px dashed rgba(201, 154, 69, 0.45);
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    .lineage-label {
+      display: block;
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: var(--maroon);
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+    }
+
+    .lineage-names {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: var(--text-dark);
+      line-height: 1.45;
+    }
+
+    .ampersand-medallion {
+      width: 68px;
+      height: 68px;
+      border-radius: 50%;
+      background: var(--maroon);
+      border: 2px solid var(--gold);
+      color: var(--gold-light);
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2.2rem;
+      font-style: italic;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto;
+    }
+
+    /* Events Schedule */
+    .events-section {
+      background: var(--cream-alt);
+    }
+
+    .events-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.65rem;
+    }
+
+    .event-card {
+      background: #fff;
+      border: 1px solid rgba(201, 154, 69, 0.4);
+      padding: 2rem 1.75rem;
+      transition: transform 0.25s, box-shadow 0.25s;
+    }
+
+    .event-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 14px 30px rgba(104, 18, 30, 0.09);
+    }
+
+    .event-card.featured {
+      border: 2px solid var(--gold);
+      background: linear-gradient(180deg, #fffdf9 0%, #fff5e3 100%);
+    }
+
+    .event-badge {
+      display: inline-block;
+      background: var(--maroon);
+      color: var(--gold-light);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      padding: 0.3rem 0.8rem;
+      margin-bottom: 1rem;
+    }
+
+    .event-title {
+      font-size: 1.8rem;
+      color: var(--maroon);
+      margin-bottom: 0.65rem;
+      font-weight: 700;
+      line-height: 1.25;
+    }
+
+    .event-meta {
+      font-size: 0.9rem;
+      color: var(--text-dark);
+      margin-bottom: 0.45rem;
+      display: flex;
+      align-items: flex-start;
+      gap: 0.5rem;
+    }
+
+    .event-meta strong {
+      color: var(--maroon);
+      min-width: 58px;
+    }
+
+    .dress-code-box {
+      margin-top: 0.9rem;
+      padding: 0.75rem 0.9rem;
+      background: #fff8eb;
+      border-left: 3px solid var(--saffron);
+      font-size: 0.85rem;
+      color: #4a2518;
+      line-height: 1.5;
+    }
+
+    .dress-code-box strong {
+      color: var(--maroon);
+      text-transform: uppercase;
+      font-size: 0.74rem;
+      letter-spacing: 1px;
+      display: block;
+      margin-bottom: 0.2rem;
+    }
+
+    /* Venue & Map Section */
+    .venue-section {
+      background: var(--cream);
+    }
+
+    .venue-wrapper {
+      display: grid;
+      grid-template-columns: 1fr 1.25fr;
+      gap: 2rem;
+      background: #fff;
+      border: 1px solid rgba(201, 154, 69, 0.45);
+      padding: 2rem;
+      align-items: center;
+      box-shadow: 0 12px 30px rgba(104, 18, 30, 0.06);
+    }
+
+    .venue-details h3 {
+      font-size: 2rem;
+      color: var(--maroon);
+      margin-bottom: 0.5rem;
+    }
+
+    .venue-address {
+      color: var(--text-muted);
+      font-size: 0.98rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .venue-secondary {
+      background: var(--cream-alt);
+      padding: 1rem 1.2rem;
+      border-left: 3px solid var(--saffron);
+      margin-bottom: 1.5rem;
+      font-size: 0.88rem;
+    }
+
+    .map-frame {
+      width: 100%;
+      height: 340px;
+      border: 1px solid rgba(201, 154, 69, 0.45);
+    }
+
+    /* Footer */
+    footer {
+      background: var(--maroon-dark);
+      color: #e8d8bc;
+      text-align: center;
+      padding: 3.5rem 1.5rem 5rem;
+      border-top: 2px solid var(--gold);
+    }
+
+    footer h2 {
+      font-size: 2.3rem;
+      color: var(--gold-light);
+      margin-bottom: 0.4rem;
+    }
+
+    .hashtag {
+      font-family: 'Cinzel', serif;
+      letter-spacing: 2px;
+      color: var(--gold);
+      font-size: 0.95rem;
+      margin-top: 0.75rem;
+    }
+
+    .wedding-video-player {
+      display: block;
+      width: 100%;
+      max-height: 58vh;
+      aspect-ratio: 9 / 16;
+      object-fit: contain;
+      background: #120207;
+      border: 1px solid rgba(201, 154, 69, 0.65);
+      margin: 0.85rem auto 0;
+    }
+
+    /* Video Generator Modal */
+    .modal-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(24, 3, 7, 0.9);
+      backdrop-filter: blur(6px);
+      z-index: 2000;
+      justify-content: center;
+      align-items: center;
+      padding: 1rem;
+    }
+
+    .modal-overlay.active {
+      display: flex;
+    }
+
+    .modal-box {
+      background: #2b060d;
+      border: 1.5px solid var(--gold);
+      max-width: 470px;
+      width: 100%;
+      padding: 1.35rem;
+      text-align: center;
+      color: #fffaf0;
+      position: relative;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.75);
+      max-height: 95vh;
+      overflow-y: auto;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 0.65rem;
+      right: 0.95rem;
+      background: none;
+      border: none;
+      color: var(--gold-light);
+      font-size: 1.65rem;
+      cursor: pointer;
+    }
+
+    .canvas-preview-wrap {
+      margin: 0.85rem auto;
+      width: 235px;
+      height: 418px;
+      border: 1.5px solid var(--gold);
+      background: #3b0710;
+      overflow: hidden;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.55);
+    }
+
+    #inviteCanvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .slide-pills {
+      display: flex;
+      justify-content: center;
+      gap: 0.35rem;
+      flex-wrap: wrap;
+      margin: 0.5rem 0;
+    }
+
+    .slide-pill {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(240, 211, 144, 0.4);
+      color: var(--gold-light);
+      font-size: 0.68rem;
+      padding: 0.25rem 0.55rem;
+      cursor: pointer;
+      border-radius: 2px;
+    }
+
+    .slide-pill:hover {
+      background: rgba(201, 154, 69, 0.25);
+    }
+
+    .progress-bar-wrap {
+      width: 100%;
+      height: 8px;
+      background: rgba(255, 255, 255, 0.12);
+      border-radius: 4px;
+      overflow: hidden;
+      margin: 0.75rem 0;
+      display: none;
+    }
+
+    .progress-bar-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #e07b24, var(--gold-light));
+      transition: width 0.15s linear;
+    }
+
+    .modal-btn-row {
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+      margin-top: 0.65rem;
+    }
+
+    @media (max-width: 820px) {
+      .couple-grid {
+        grid-template-columns: 1fr;
+      }
+      .venue-wrapper {
+        grid-template-columns: 1fr;
+      }
+      .nav-links {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#" class="nav-brand">S &amp; D</a>
+    <ul class="nav-links">
+      <li><a href="#couple">Couple &amp; Family</a></li>
+      <li><a href="#events">Events</a></li>
+      <li><a href="#venue">Venue &amp; Map</a></li>
+      <li><a href="#" onclick="openVideoModal(); return false;" style="color: var(--gold-light); font-weight: 600;">Video Invite</a></li>
+    </ul>
+  </nav>
+
+  <!-- Simple Floating Play / Pause Button -->
+  <button class="music-pill" onclick="toggleSiteMusic()" aria-label="Play or Pause Music">
+    <span class="music-pill-icon" id="siteMusicIcon">&#9654;</span>
+    <span id="siteMusicLabel">Play Music</span>
+  </button>
+
+  <!-- Website track: larger/high-quality MP3 in assets/wedding-website.mp3 -->
+  <audio id="siteAudioEl" loop preload="auto" autoplay playsinline>
+    <source src="assets/wedding-website.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- Video track: smaller/compressed MP3 in assets/wedding-video.mp3 -->
+  <audio id="videoAudioEl" loop preload="auto" playsinline>
+    <source src="assets/wedding-video.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="hero-frame">
+      <p class="invocation">॥ श्री गणेशाय नमः ॥</p>
+      <p class="hero-subtitle">With the heavenly blessings of our elders, we cordially invite you to the Shubh Vivah of</p>
+      <h1>Swatantra <span>&amp;</span> Divyanshi</h1>
+      <div class="hero-date-badge">TUESDAY, 9TH FEBRUARY 2027 &bull; PRAYAGRAJ</div>
+
+      <!-- Countdown Timer -->
+      <div class="countdown-grid" id="countdown">
+        <div class="countdown-box">
+          <span class="countdown-num" id="days">00</span>
+          <span class="countdown-label">Days</span>
+        </div>
+        <div class="countdown-box">
+          <span class="countdown-num" id="hours">00</span>
+          <span class="countdown-label">Hours</span>
+        </div>
+        <div class="countdown-box">
+          <span class="countdown-num" id="minutes">00</span>
+          <span class="countdown-label">Minutes</span>
+        </div>
+        <div class="countdown-box">
+          <span class="countdown-num" id="seconds">00</span>
+          <span class="countdown-label">Seconds</span>
+        </div>
+      </div>
+
+      <div class="hero-actions">
+        <button class="btn-gold" onclick="openVideoModal()">
+          &#9654; Watch &amp; Download Video Invite (45s)
+        </button>
+        <a href="#events" class="btn-outline-gold">View Schedule</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Couple & Family Blessings Section -->
+  <section class="couple-section" id="couple">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">॥ शुभ विवाह संस्कार ॥</span>
+        <h2 class="section-title">The Groom &amp; The Bride</h2>
+        <div class="divider"></div>
+      </div>
+
+      <div class="couple-grid">
+        <!-- Groom -->
+        <div class="person-card">
+          <span class="person-role">Chiranjeevi &bull; The Groom</span>
+          <h3 class="person-name">Swatantra</h3>
+          <div class="lineage-block">
+            <span class="lineage-label">Beloved Son of</span>
+            <p class="lineage-names">Smt. Sangeeta Pandey &amp;<br />Prof. Pradeep Kumar Pandey</p>
+          </div>
+          <div class="lineage-block">
+            <span class="lineage-label">Grandson of</span>
+            <p class="lineage-names">Smt. Kamla Devi Pandey &amp;<br />Late Jagannath Prasad Pandey</p>
+          </div>
+        </div>
+
+        <div class="ampersand-medallion">&amp;</div>
+
+        <!-- Bride -->
+        <div class="person-card">
+          <span class="person-role">Ayushmati &bull; The Bride</span>
+          <h3 class="person-name">Divyanshi</h3>
+          <div class="lineage-block">
+            <span class="lineage-label">Beloved Daughter of</span>
+            <p class="lineage-names">Smt. Rani Mishra &amp;<br />Sri. Achal Mishra</p>
+          </div>
+          <div class="lineage-block">
+            <span class="lineage-label">Granddaughter of</span>
+            <p class="lineage-names">Late Vimla Mishra &amp;<br />Late Santosh Kumar Mishra</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Events Itinerary Section -->
+  <section class="events-section" id="events">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">॥ मांगलिक कार्यक्रम ॥</span>
+        <h2 class="section-title">Auspicious Ceremonies</h2>
+        <div class="divider"></div>
+      </div>
+
+      <div class="events-grid">
+        <!-- Event 1 -->
+        <div class="event-card">
+          <span class="event-badge">8th February 2027</span>
+          <h3 class="event-title">Upnayan Sanskar</h3>
+          <p class="event-meta"><strong>Time:</strong> <span>10:00 AM onwards</span></p>
+          <p class="event-meta"><strong>Venue:</strong> <span>A1, Second Floor, Sai Dham Nakshatra Apartment, Ashok Nagar, Prayagraj</span></p>
+        </div>
+
+        <!-- Event 2 -->
+        <div class="event-card">
+          <span class="event-badge">8th February 2027</span>
+          <h3 class="event-title">Rang &amp; Raag (Mehendi &amp; Sangeet)</h3>
+          <p class="event-meta"><strong>Time:</strong> <span>6:00 PM onwards</span></p>
+          <p class="event-meta"><strong>Venue:</strong> <span>A1, Second Floor, Sai Dham Nakshatra Apartment, Ashok Nagar, Prayagraj</span></p>
+          <div class="dress-code-box">
+            <strong>Dress Code</strong>
+            Bring out your Gota patti and Lahariya outfits — let's make the celebration colourful, vibrant, and full of desi charm!
+          </div>
+        </div>
+
+        <!-- Event 3 -->
+        <div class="event-card">
+          <span class="event-badge">9th February 2027</span>
+          <h3 class="event-title">Haldi Ceremony</h3>
+          <p class="event-meta"><strong>Time:</strong> <span>10:00 AM onwards</span></p>
+          <p class="event-meta"><strong>Venue:</strong> <span>A1, Second Floor, Sai Dham Nakshatra Apartment, Ashok Nagar, Prayagraj</span></p>
+        </div>
+
+        <!-- Event 4 -->
+        <div class="event-card">
+          <span class="event-badge">9th February 2027</span>
+          <h3 class="event-title">Tilak Ceremony</h3>
+          <p class="event-meta"><strong>Time:</strong> <span>3:00 PM onwards</span></p>
+          <p class="event-meta"><strong>Venue:</strong> <span>A1, Second Floor, Sai Dham Nakshatra Apartment, Ashok Nagar, Prayagraj</span></p>
+        </div>
+
+        <!-- Event 5 -->
+        <div class="event-card featured">
+          <span class="event-badge">9th February 2027 &bull; Shubh Vivah</span>
+          <h3 class="event-title">Wedding (Barat)</h3>
+          <p class="event-meta"><strong>Time:</strong> <span>7:00 PM (Barat Arrival)</span></p>
+          <p class="event-meta"><strong>Venue:</strong> <span>Bhagwati Garden, Nyay Marg, Ashok Nagar, Prayagraj (Near Circuit House)</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Venue & Map Section -->
+  <section class="venue-section" id="venue">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Getting There</span>
+        <h2 class="section-title">Wedding Venue &amp; Directions</h2>
+        <div class="divider"></div>
+      </div>
+
+      <div class="venue-wrapper">
+        <div class="venue-details">
+          <h3>Bhagwati Garden</h3>
+          <p class="venue-address">
+            Nyay Marg, Ashok Nagar,<br />
+            Prayagraj, Uttar Pradesh<br />
+            <em>(Near Circuit House)</em>
+          </p>
+
+          <div class="venue-secondary">
+            <strong>Pre-Wedding Ceremonies Venue:</strong><br />
+            A1, Second Floor, Sai Dham Nakshatra Apartment, Ashok Nagar, Prayagraj
+          </div>
+
+          <a
+            href="https://www.google.com/maps/search/?api=1&query=Bhagwati+Garden+Nyay+Marg+Ashok+Nagar+Prayagraj"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-gold"
+          >
+            Open in Google Maps
+          </a>
+        </div>
+
+        <div>
+          <iframe
+            class="map-frame"
+            loading="lazy"
+            allowfullscreen
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://maps.google.com/maps?q=Bhagwati%20Garden%20Nyay%20Marg%20Ashok%20Nagar%20Prayagraj&t=&z=15&ie=UTF8&iwloc=&output=embed"
+            title="Bhagwati Garden, Prayagraj Map"
+          ></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <h2>Swatantra &amp; Divyanshi</h2>
+    <p>9th February 2027 &bull; Prayagraj</p>
+    <p class="hashtag">#SwatantraKiDivyanshi</p>
+  </footer>
+
+  <!-- Video Invite Generator Modal -->
+  <div class="modal-overlay" id="videoModal">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeVideoModal()" aria-label="Close">&times;</button>
+      <h3 class="royal-font" style="color: var(--gold-light); font-size: 1.05rem;">Shubh Vivah Video Invite</h3>
+      <p style="font-size: 0.76rem; color: #f0dec0; margin-top: 0.2rem;">
+        45 Seconds &bull; 7 Event-Themed Slides &bull; Instrumental Sitar Audio
+      </p>
+
+      <!-- The original invitation video, with instrumental audio already embedded -->
+      <video id="weddingVideoPlayer" class="wedding-video-player" controls playsinline preload="metadata">
+        <source src="assets/wedding-invitation-with-music.mp4" type="video/mp4">
+        Your browser does not support MP4 video playback.
+      </video>
+      <div class="modal-btn-row" style="margin-top: 1rem;">
+        <a class="btn-gold" href="assets/wedding-invitation-with-music.mp4" download="Swatantra-Divyanshi-Wedding-Invitation.mp4" style="display: inline-flex; align-items: center; justify-content: center; text-decoration: none;">
+          &#8595; Download Wedding Video (MP4)
+        </a>
+      </div>
+      <p style="font-size: 0.72rem; color: #f0dec0; margin-top: 0.65rem;">45-second video with instrumental music included</p>
+      <!-- Retained off-screen for compatibility with the original v6 script; no recording is used. -->
+      <div style="display:none"><canvas id="inviteCanvas" width="540" height="960"></canvas></div>
+    </div>
+  </div>
+
+  <script>
+    // 1. Live Countdown to 9th Feb 2027, 7:00 PM IST
+    const weddingDate = new Date('2027-02-09T19:00:00+05:30').getTime();
+
+    function updateCountdown() {
+      const now = new Date().getTime();
+      const distance = weddingDate - now;
+      if (distance <= 0) return;
+
+      document.getElementById('days').textContent = String(Math.floor(distance / (1000 * 60 * 60 * 24))).padStart(2, '0');
+      document.getElementById('hours').textContent = String(Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60))).padStart(2, '0');
+      document.getElementById('minutes').textContent = String(Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60))).padStart(2, '0');
+      document.getElementById('seconds').textContent = String(Math.floor((distance % (1000 * 60)) / 1000)).padStart(2, '0');
+    }
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    // 2. Play / Pause Controller for Website Vocal Track ("Aaj Janakpur Mangal")
+    const siteAudioEl = document.getElementById('siteAudioEl');
+    let audioCtx = null;
+    let siteSynthStop = null;
+    let isSitePlaying = false;
+    let siteMusicWasPlayingBeforeVideo = false;
+
+    const mangalVocalFallbackNotes = [
+      261.63, 293.66, 329.63, 392.00, 440.00, 523.25, 440.00, 392.00,
+      329.63, 392.00, 440.00, 392.00, 329.63, 293.66, 261.63, 293.66
+    ];
+
+    const instrumentalFallbackNotes = [
+      293.66, 329.63, 392.00, 440.00, 523.25, 440.00, 392.00, 329.63,
+      261.63, 293.66, 329.63, 392.00, 329.63, 293.66, 261.63, 293.66
+    ];
+
+    function startFallbackSynth(notes, destinationNode) {
+      if (!audioCtx) {
+        audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      }
+      if (audioCtx.state === 'suspended') audioCtx.resume();
+      let step = 0;
+
+      const drone1 = audioCtx.createOscillator();
+      const drone2 = audioCtx.createOscillator();
+      const droneGain = audioCtx.createGain();
+      drone1.type = 'sine';
+      drone2.type = 'sine';
+      drone1.frequency.value = 130.81;
+      drone2.frequency.value = 196.00;
+      droneGain.gain.value = 0.028;
+      drone1.connect(droneGain);
+      drone2.connect(droneGain);
+      droneGain.connect(audioCtx.destination);
+      if (destinationNode) droneGain.connect(destinationNode);
+      drone1.start();
+      drone2.start();
+
+      const playNote = () => {
+        if (!audioCtx) return;
+        const now = audioCtx.currentTime;
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = 'triangle';
+        osc.frequency.setValueAtTime(notes[step % notes.length], now);
+
+        gain.gain.setValueAtTime(0.001, now);
+        gain.gain.exponentialRampToValueAtTime(0.085, now + 0.08);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.62);
+
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        if (destinationNode) gain.connect(destinationNode);
+
+        osc.start(now);
+        osc.stop(now + 0.65);
+        step++;
+      };
+
+      playNote();
+      const timer = setInterval(playNote, 680);
+      return () => {
+        clearInterval(timer);
+        try { drone1.stop(); drone2.stop(); } catch (e) {}
+      };
+    }
+
+    function setSiteMusicUI(playing) {
+      isSitePlaying = playing;
+      document.getElementById('siteMusicIcon').innerHTML = playing ? '&#10074;&#10074;' : '&#9654;';
+      document.getElementById('siteMusicLabel').textContent = playing ? 'Pause Music' : 'Play Music';
+    }
+
+    function startSiteMusic() {
+      if (isSitePlaying) return Promise.resolve();
+      return siteAudioEl.play()
+        .then(() => {
+          setSiteMusicUI(true);
+        })
+        .catch((err) => {
+          setSiteMusicUI(false);
+          const label = document.getElementById('siteMusicLabel');
+          if (err && err.name === 'NotAllowedError') {
+            // Autoplay was blocked by the browser. Start on the visitor's first
+            // interaction anywhere on the page (or via the music button).
+            label.textContent = 'Tap anywhere for Music';
+          } else {
+            label.textContent = 'Music unavailable';
+            console.warn('Website music could not be loaded. Check assets/wedding-website.mp3.', err);
+          }
+        });
+    }
+
+    function toggleSiteMusic() {
+      if (isSitePlaying) {
+        siteAudioEl.pause();
+        if (siteSynthStop) {
+          siteSynthStop();
+          siteSynthStop = null;
+        }
+        setSiteMusicUI(false);
+        return;
+      }
+      startSiteMusic();
+    }
+
+    // Try audible autoplay as soon as the page is ready. Browsers may block it;
+    // in that case the first visitor tap/click/key press starts the same MP3.
+    window.addEventListener('load', () => {
+      startSiteMusic();
+    }, { once: true });
+
+    function startMusicOnFirstInteraction(event) {
+      if (event.target && event.target.closest && (event.target.closest('.music-pill') || event.target.closest('#videoModal'))) return;
+      if (!isSitePlaying) startSiteMusic();
+      document.removeEventListener('pointerdown', startMusicOnFirstInteraction, true);
+      document.removeEventListener('keydown', startMusicOnFirstInteraction, true);
+    }
+    document.addEventListener('pointerdown', startMusicOnFirstInteraction, true);
+    document.addEventListener('keydown', startMusicOnFirstInteraction, true);
+
+    // 3. 45-Second Event-Themed Video Invite Renderer (7 Slides = 45.0s)
+    const canvas = document.getElementById('inviteCanvas');
+    const ctx = canvas.getContext('2d');
+    const videoAudioEl = document.getElementById('videoAudioEl');
+    // Web Audio provides a more reliable audio track for MediaRecorder than
+    // HTMLMediaElement.captureStream(), which can be missing or flaky on file:// pages.
+    let exportAudioContext = null;
+    let exportAudioSource = null;
+    let exportAudioDestination = null;
+    let animFrameId = null;
+    let isRecording = false;
+    let previewStart = performance.now();
+
+    const TOTAL_DURATION = 45.0;
+    const TOTAL_SLIDES = 7;
+    const SLIDE_DURATION = TOTAL_DURATION / TOTAL_SLIDES;
+
+    const particles = Array.from({ length: 32 }, (_, i) => ({
+      x: Math.random() * 540,
+      y: Math.random() * 960,
+      r: 2.5 + Math.random() * 4,
+      speedY: 0.65 + Math.random() * 1.15,
+      drift: (Math.random() - 0.5) * 0.85,
+      seed: i
+    }));
+
+    function drawMandala(cx, cy, radius, angle, strokeColor) {
+      ctx.save();
+      ctx.translate(cx, cy);
+      ctx.rotate(angle);
+      ctx.strokeStyle = strokeColor;
+      ctx.lineWidth = 1.4;
+      for (let i = 0; i < 16; i++) {
+        ctx.rotate(Math.PI / 8);
+        ctx.beginPath();
+        ctx.ellipse(0, radius * 0.45, radius * 0.17, radius * 0.45, 0, 0, Math.PI * 2);
+        ctx.stroke();
+      }
+      ctx.beginPath();
+      ctx.arc(0, 0, radius, 0, Math.PI * 2);
+      ctx.stroke();
+      ctx.restore();
+    }
+
+    function drawSwastika(cx, cy, size, color) {
+      ctx.save();
+      ctx.translate(cx, cy);
+      ctx.strokeStyle = color;
+      ctx.fillStyle = color;
+      ctx.lineWidth = 2.6;
+      ctx.lineCap = 'round';
+
+      ctx.beginPath();
+      ctx.moveTo(-size, 0); ctx.lineTo(size, 0);
+      ctx.moveTo(0, -size); ctx.lineTo(0, size);
+      ctx.moveTo(0, -size); ctx.lineTo(size * 0.75, -size);
+      ctx.moveTo(size, 0); ctx.lineTo(size, size * 0.75);
+      ctx.moveTo(0, size); ctx.lineTo(-size * 0.75, size);
+      ctx.moveTo(-size, 0); ctx.lineTo(-size, -size * 0.75);
+      ctx.stroke();
+
+      const d = size * 0.45;
+      [[-d, -d], [d, -d], [d, d], [-d, d]].forEach(([dx, dy]) => {
+        ctx.beginPath();
+        ctx.arc(dx, dy, 2.2, 0, Math.PI * 2);
+        ctx.fill();
+      });
+      ctx.restore();
+    }
+
+    function drawEventThemeBackground(slideIdx, w, h, elapsedSec) {
+      if (slideIdx === 0 || slideIdx === 1) {
+        const grad = ctx.createRadialGradient(w / 2, h * 0.42, 35, w / 2, h / 2, h * 0.78);
+        grad.addColorStop(0, '#8a1c14');
+        grad.addColorStop(0.55, '#590d16');
+        grad.addColorStop(1, '#2b040a');
+        ctx.fillStyle = grad;
+        ctx.fillRect(0, 0, w, h);
+
+        drawMandala(w / 2, 185, 145, elapsedSec * 0.22, 'rgba(240, 211, 144, 0.14)');
+        drawMandala(w / 2, h - 170, 130, -elapsedSec * 0.22, 'rgba(240, 211, 144, 0.14)');
+
+        for (let gx = 60; gx <= w - 60; gx += 28) {
+          const sag = Math.sin(((gx - 60) / (w - 120)) * Math.PI) * 26;
+          ctx.fillStyle = gx % 56 === 0 ? '#f59e0b' : '#ea580c';
+          ctx.beginPath();
+          ctx.arc(gx, 42 + sag, 5.5, 0, Math.PI * 2);
+          ctx.fill();
+        }
+      } else if (slideIdx === 2) {
+        const grad = ctx.createRadialGradient(w / 2, h * 0.45, 30, w / 2, h / 2, h * 0.8);
+        grad.addColorStop(0, '#b45309');
+        grad.addColorStop(0.5, '#78350f');
+        grad.addColorStop(1, '#3b1706');
+        ctx.fillStyle = grad;
+        ctx.fillRect(0, 0, w, h);
+
+        drawMandala(w / 2, h / 2, 195, elapsedSec * 0.18, 'rgba(253, 224, 71, 0.12)');
+
+        ctx.save();
+        ctx.strokeStyle = 'rgba(254, 243, 199, 0.28)';
+        ctx.lineWidth = 3;
+        ctx.beginPath();
+        ctx.moveTo(40, 160);
+        ctx.quadraticCurveTo(w * 0.45, h * 0.55, w - 40, h - 140);
+        ctx.stroke();
+        ctx.lineWidth = 1.5;
+        ctx.beginPath();
+        ctx.moveTo(40, 172);
+        ctx.quadraticCurveTo(w * 0.45, h * 0.57, w - 40, h - 128);
+        ctx.stroke();
+        ctx.restore();
+
+        const flicker = Math.sin(elapsedSec * 14) * 3;
+        ctx.fillStyle = '#92400e';
+        ctx.fillRect(w / 2 - 42, h - 68, 84, 16);
+        ctx.fillStyle = '#f97316';
+        ctx.beginPath();
+        ctx.ellipse(w / 2, h - 82, 16, 20 + flicker, 0, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.fillStyle = '#fde047';
+        ctx.beginPath();
+        ctx.ellipse(w / 2, h - 79, 8, 12 + flicker * 0.6, 0, 0, Math.PI * 2);
+        ctx.fill();
+      } else if (slideIdx === 3) {
+        const grad = ctx.createLinearGradient(0, 0, w, h);
+        grad.addColorStop(0, '#831843');
+        grad.addColorStop(0.5, '#065f46');
+        grad.addColorStop(1, '#701a75');
+        ctx.fillStyle = grad;
+        ctx.fillRect(0, 0, w, h);
+
+        ctx.save();
+        ctx.strokeStyle = 'rgba(253, 224, 71, 0.14)';
+        ctx.lineWidth = 2.2;
+        for (let offset = -h; offset < w + h; offset += 48) {
+          ctx.beginPath();
+          for (let y = 0; y <= h; y += 20) {
+            const waveX = offset - y * 0.7 + Math.sin(y * 0.08 + elapsedSec * 2) * 8;
+            if (y === 0) ctx.moveTo(waveX, y);
+            else ctx.lineTo(waveX, y);
+          }
+          ctx.stroke();
+        }
+        ctx.restore();
+
+        ctx.fillStyle = 'rgba(253, 224, 71, 0.35)';
+        for (let gy = 140; gy < h - 140; gy += 65) {
+          [42, w - 42].forEach(gx => {
+            ctx.save();
+            ctx.translate(gx, gy);
+            ctx.rotate(Math.PI / 4);
+            ctx.fillRect(-7, -7, 14, 14);
+            ctx.restore();
+          });
+        }
+      } else if (slideIdx === 4) {
+        const grad = ctx.createRadialGradient(w / 2, h * 0.4, 30, w / 2, h / 2, h * 0.82);
+        grad.addColorStop(0, '#f59e0b');
+        grad.addColorStop(0.55, '#b45309');
+        grad.addColorStop(1, '#5c2404');
+        ctx.fillStyle = grad;
+        ctx.fillRect(0, 0, w, h);
+
+        drawMandala(w / 2, 230, 175, elapsedSec * 0.25, 'rgba(254, 249, 195, 0.22)');
+        drawMandala(w / 2, h - 200, 150, -elapsedSec * 0.25, 'rgba(254, 249, 195, 0.18)');
+
+        for (let gx = 45; gx <= w - 45; gx += 24) {
+          ctx.fillStyle = gx % 48 === 0 ? '#fef08a' : '#ea580c';
+          ctx.beginPath();
+          ctx.arc(gx, 46 + Math.sin(gx * 0.05) * 10, 6.5, 0, Math.PI * 2);
+          ctx.fill();
+        }
+      } else if (slideIdx === 5) {
+        const grad = ctx.createRadialGradient(w / 2, h * 0.4, 30, w / 2, h / 2, h * 0.8);
+        grad.addColorStop(0, '#b91c1c');
+        grad.addColorStop(0.55, '#7f1d1d');
+        grad.addColorStop(1, '#360707');
+        ctx.fillStyle = grad;
+        ctx.fillRect(0, 0, w, h);
+
+        drawMandala(w / 2, h / 2, 185, elapsedSec * 0.2, 'rgba(253, 224, 71, 0.15)');
+
+        ctx.save();
+        ctx.translate(w / 2, h - 75);
+        ctx.fillStyle = '#15803d';
+        [-18, -8, 8, 18].forEach(lx => {
+          ctx.beginPath();
+          ctx.ellipse(lx, -16, 5, 13, lx * 0.03, 0, Math.PI * 2);
+          ctx.fill();
+        });
+        ctx.fillStyle = '#92400e';
+        ctx.beginPath();
+        ctx.arc(0, -14, 11, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.fillStyle = '#eab308';
+        ctx.beginPath();
+        ctx.arc(0, 4, 17, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+      } else {
+        const grad = ctx.createRadialGradient(w / 2, h * 0.42, 40, w / 2, h / 2, h * 0.8);
+        grad.addColorStop(0, '#991b1b');
+        grad.addColorStop(0.5, '#580c17');
+        grad.addColorStop(1, '#240308');
+        ctx.fillStyle = grad;
+        ctx.fillRect(0, 0, w, h);
+
+        drawMandala(w / 2, h * 0.45, 200, elapsedSec * 0.22, 'rgba(240, 211, 144, 0.16)');
+
+        ctx.strokeStyle = 'rgba(253, 224, 71, 0.6)';
+        ctx.lineWidth = 2.5;
+        ctx.beginPath();
+        ctx.moveTo(42, h - 60);
+        ctx.lineTo(42, 170);
+        ctx.quadraticCurveTo(w / 2, 55, w - 42, 170);
+        ctx.lineTo(w - 42, h - 60);
+        ctx.stroke();
+
+        [75, 115, w - 115, w - 75].forEach((fx, idx) => {
+          const len = idx % 2 === 0 ? 150 : 120;
+          ctx.strokeStyle = 'rgba(255, 250, 240, 0.45)';
+          ctx.lineWidth = 1.5;
+          ctx.beginPath();
+          ctx.moveTo(fx, 95);
+          ctx.lineTo(fx, 95 + len);
+          ctx.stroke();
+          ctx.fillStyle = '#f59e0b';
+          ctx.beginPath();
+          ctx.arc(fx, 95 + len, 5, 0, Math.PI * 2);
+          ctx.fill();
+        });
+      }
+
+      particles.forEach(p => {
+        p.y += p.speedY;
+        p.x += p.drift;
+        if (p.y > h) p.y = 0;
+        if (p.x > w) p.x = 0;
+        if (p.x < 0) p.x = w;
+
+        if (slideIdx === 4) {
+          ctx.fillStyle = p.seed % 2 === 0 ? 'rgba(254, 240, 138, 0.75)' : 'rgba(251, 146, 60, 0.65)';
+        } else if (slideIdx === 3) {
+          ctx.fillStyle = p.seed % 2 === 0 ? 'rgba(244, 114, 182, 0.65)' : 'rgba(253, 224, 71, 0.65)';
+        } else {
+          ctx.fillStyle = p.seed % 2 === 0 ? 'rgba(255, 183, 50, 0.55)' : 'rgba(240, 211, 144, 0.55)';
+        }
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        ctx.fill();
+      });
+
+      ctx.strokeStyle = '#e5b85c';
+      ctx.lineWidth = 3;
+      ctx.strokeRect(20, 20, w - 40, h - 40);
+      ctx.strokeStyle = 'rgba(253, 230, 138, 0.45)';
+      ctx.lineWidth = 1;
+      ctx.strokeRect(30, 30, w - 60, h - 60);
+
+      drawSwastika(82, 102, 12, '#fde68a');
+      drawSwastika(w - 82, 102, 12, '#fde68a');
+
+      ctx.textAlign = 'center';
+      ctx.fillStyle = '#fde68a';
+      ctx.font = 'bold 17px Georgia, serif';
+      ctx.fillText('॥ श्री गणेशाय नमः ॥', w / 2, 108);
+    }
+
+    function drawEventSlide(w, h, slideNum, sanskritTag, title, subtitle, dateStr, timeStr, venueLines, dressCodeLines) {
+      ctx.fillStyle = '#fde047';
+      ctx.font = 'bold 16px Georgia, serif';
+      ctx.fillText(sanskritTag, w / 2, 168);
+
+      ctx.strokeStyle = '#e5b85c';
+      ctx.lineWidth = 1.5;
+      ctx.beginPath();
+      ctx.moveTo(120, 188);
+      ctx.lineTo(w - 120, 188);
+      ctx.stroke();
+
+      ctx.fillStyle = '#fef3c7';
+      ctx.font = '15px Georgia, serif';
+      ctx.fillText(`CEREMONY ${slideNum} OF 5`, w / 2, 224);
+
+      ctx.fillStyle = '#fffaf0';
+      ctx.font = 'bold 40px Georgia, serif';
+      ctx.fillText(title, w / 2, 286);
+
+      let nextY = 325;
+      if (subtitle) {
+        ctx.fillStyle = '#fde68a';
+        ctx.font = 'italic 24px Georgia, serif';
+        ctx.fillText(subtitle, w / 2, 322);
+        nextY = 355;
+      }
+
+      ctx.fillStyle = 'rgba(20, 5, 5, 0.35)';
+      ctx.strokeStyle = 'rgba(253, 230, 138, 0.6)';
+      ctx.lineWidth = 1.5;
+      ctx.fillRect(65, nextY, w - 130, 105);
+      ctx.strokeRect(65, nextY, w - 130, 105);
+
+      ctx.fillStyle = '#fde68a';
+      ctx.font = 'bold 22px Georgia, serif';
+      ctx.fillText(dateStr, w / 2, nextY + 40);
+
+      ctx.fillStyle = '#fffaf0';
+      ctx.font = '20px Georgia, serif';
+      ctx.fillText(timeStr, w / 2, nextY + 78);
+
+      const venueStartY = nextY + 145;
+      ctx.fillStyle = '#fde047';
+      ctx.font = 'bold 16px Georgia, serif';
+      ctx.fillText('VENUE', w / 2, venueStartY);
+
+      ctx.fillStyle = '#fffaf0';
+      ctx.font = '19px Georgia, serif';
+      venueLines.forEach((line, idx) => {
+        ctx.fillText(line, w / 2, venueStartY + 32 + idx * 27);
+      });
+
+      if (dressCodeLines && dressCodeLines.length) {
+        const dcStartY = venueStartY + 130;
+        ctx.fillStyle = '#fde047';
+        ctx.font = 'bold 15px Georgia, serif';
+        ctx.fillText('DRESS CODE', w / 2, dcStartY);
+
+        ctx.fillStyle = '#fef9c3';
+        ctx.font = 'italic 16px Georgia, serif';
+        dressCodeLines.forEach((line, idx) => {
+          ctx.fillText(line, w / 2, dcStartY + 25 + idx * 22);
+        });
+      }
+
+      ctx.fillStyle = '#fde68a';
+      ctx.font = 'italic 17px Georgia, serif';
+      ctx.fillText('Swatantra & Divyanshi • #SwatantraKiDivyanshi', w / 2, 825);
+    }
+
+    function drawFrame(elapsedSec) {
+      const w = canvas.width;
+      const h = canvas.height;
+      const loopSec = elapsedSec % TOTAL_DURATION;
+      const slideIdx = Math.min(TOTAL_SLIDES - 1, Math.floor(loopSec / SLIDE_DURATION));
+      const localT = loopSec - slideIdx * SLIDE_DURATION;
+
+      drawEventThemeBackground(slideIdx, w, h, elapsedSec);
+
+      const fade = Math.min(1, localT * 2.5, (SLIDE_DURATION - localT) * 2.5);
+      ctx.globalAlpha = Math.max(0, fade);
+      ctx.textAlign = 'center';
+
+      // SLIDE 0: Couple & Shubh Vivah Announcement
+      if (slideIdx === 0) {
+        ctx.fillStyle = '#fde047';
+        ctx.font = 'bold 18px Georgia, serif';
+        ctx.fillText('॥ शुभ विवाह निमंत्रण ॥', w / 2, 180);
+
+        ctx.fillStyle = '#fffaf0';
+        ctx.font = 'italic 21px Georgia, serif';
+        ctx.fillText('With the blessings of elders, we invite you to', w / 2, 232);
+
+        ctx.fillStyle = '#fffaf0';
+        ctx.font = 'bold 54px Georgia, serif';
+        ctx.fillText('Swatantra', w / 2, 328);
+
+        ctx.fillStyle = '#fde68a';
+        ctx.font = 'italic 42px Georgia, serif';
+        ctx.fillText('weds', w / 2, 390);
+
+        ctx.fillStyle = '#fffaf0';
+        ctx.font = 'bold 54px Georgia, serif';
+        ctx.fillText('Divyanshi', w / 2, 460);
+
+        ctx.strokeStyle = '#e5b85c';
+        ctx.lineWidth = 1.5;
+        ctx.beginPath();
+        ctx.moveTo(100, 515);
+        ctx.lineTo(w - 100, 515);
+        ctx.stroke();
+
+        ctx.fillStyle = '#fde68a';
+        ctx.font = 'bold 23px Georgia, serif';
+        ctx.fillText('TUESDAY, 9TH FEBRUARY 2027', w / 2, 570);
+
+        ctx.fillStyle = '#fffaf0';
+        ctx.font = '20px Georgia, serif';
+        ctx.fillText('Bhagwati Garden, Nyay Marg', w / 2, 630);
+        ctx.fillText('Ashok Nagar, Prayagraj', w / 2, 662);
+        ctx.fillText('(Near Circuit House)', w / 2, 694);
+
+        ctx.fillStyle = '#fde047';
+        ctx.font = 'italic 18px Georgia, serif';
+        ctx.fillText('#SwatantraKiDivyanshi', w / 2, 810);
+      }
+      // SLIDE 1: Sacred Lineage & Family Blessings
+      else if (slideIdx === 1) {
+        ctx.fillStyle = '#fde047';
+        ctx.font = 'bold 19px Georgia, serif';
+        ctx.fillText('॥ कुल देवता एवं पितृ आशीर्वाद ॥', w / 2, 175);
+
+        ctx.fillStyle = '#fffaf0';
+        ctx.font = 'bold 33px Georgia, serif';
+        ctx.fillText('Chiranjeevi Swatantra', w / 2, 235);
+
+        ctx.fillStyle = '#fde68a';
+        ctx.font = 'italic 18px Georgia, serif';
+        ctx.fillText('Beloved Son of', w / 2, 272);
+        ctx.fillStyle = '#fffaf0';
+        ctx.font = '20px Georgia, serif';
+        ctx.fillText('Smt. Sangeeta Pandey & Prof. Pradeep Kumar Pandey', w / 2, 302);
+
+        ctx.fillStyle = '#fde68a';
+        ctx.font = 'italic 18px Georgia, serif';
+        ctx.fillText('Grandson of', w / 2, 342);
+        ctx.fillStyle = '#fffaf0';
+        ctx.font = '19px Georgia, serif';
+        ctx.fillText('Smt. Kamla Devi Pandey & Late Jagannath Prasad Pandey', w / 2, 372);
+
+        ctx.strokeStyle = 'rgba(253, 230, 138, 0.45)';
+        ctx.beginPath();
+        ctx.moveTo(110, 425);
+        ctx.lineTo(w - 110, 425);
+        ctx.stroke();
+
+        ctx.fillStyle = '#fffaf0';
+        ctx.font = 'bold 33px Georgia, serif';
+        ctx.fillText('Ayushmati Divyanshi', w / 2, 488);
+
+        ctx.fillStyle = '#fde68a';
+        ctx.font = 'italic 18px Georgia, serif';
+        ctx.fillText('Beloved Daughter of', w / 2, 525);
+        ctx.fillStyle = '#fffaf0';
+        ctx.font = '20px Georgia, serif';
+        ctx.fillText('Smt. Rani Mishra & Sri. Achal Mishra', w / 2, 555);
+
+        ctx.fillStyle = '#fde68a';
+        ctx.font = 'italic 18px Georgia, serif';
+        ctx.fillText('Granddaughter of', w / 2, 595);
+        ctx.fillStyle = '#fffaf0';
+        ctx.font = '19px Georgia, serif';
+        ctx.fillText('Late Vimla Mishra & Late Santosh Kumar Mishra', w / 2, 625);
+
+        ctx.fillStyle = '#fde047';
+        ctx.font = 'italic 19px Georgia, serif';
+        ctx.fillText('Request the honour of your gracious presence', w / 2, 760);
+      }
+      // SLIDE 2: Event 1 — Upnayan Sanskar
+      else if (slideIdx === 2) {
+        drawEventSlide(
+          w, h, 1,
+          '॥ उपनयन संस्कार ॥',
+          'Upnayan Sanskar',
+          null,
+          '8th February 2027',
+          '10:00 AM Onwards',
+          ['A1, Second Floor,', 'Sai Dham Nakshatra Apartment,', 'Ashok Nagar, Prayagraj'],
+          null
+        );
+      }
+      // SLIDE 3: Event 2 — Rang & Raag (Mehendi & Sangeet)
+      else if (slideIdx === 3) {
+        drawEventSlide(
+          w, h, 2,
+          '॥ मेहंदी एवं संगीत संध्या ॥',
+          'Rang & Raag',
+          '(Mehendi & Sangeet)',
+          '8th February 2027',
+          '6:00 PM Onwards',
+          ['A1, Second Floor,', 'Sai Dham Nakshatra Apartment,', 'Ashok Nagar, Prayagraj'],
+          ['Bring out your Gota patti & Lahariya outfits —', "let's make the celebration colourful, vibrant,", 'and full of desi charm!']
+        );
+      }
+      // SLIDE 4: Event 3 — Haldi Ceremony
+      else if (slideIdx === 4) {
+        drawEventSlide(
+          w, h, 3,
+          '॥ शुभ हल्दी समारोह ॥',
+          'Haldi Ceremony',
+          null,
+          '9th February 2027',
+          '10:00 AM Onwards',
+          ['A1, Second Floor,', 'Sai Dham Nakshatra Apartment,', 'Ashok Nagar, Prayagraj'],
+          null
+        );
+      }
+      // SLIDE 5: Event 4 — Tilak Ceremony
+      else if (slideIdx === 5) {
+        drawEventSlide(
+          w, h, 4,
+          '॥ शुभ तिलकोत्सव ॥',
+          'Tilak Ceremony',
+          null,
+          '9th February 2027',
+          '3:00 PM Onwards',
+          ['A1, Second Floor,', 'Sai Dham Nakshatra Apartment,', 'Ashok Nagar, Prayagraj'],
+          null
+        );
+      }
+      // SLIDE 6: Event 5 — Shubh Vivah (Wedding & Barat)
+      else if (slideIdx === 6) {
+        drawEventSlide(
+          w, h, 5,
+          '॥ पाणिग्रहण संस्कार ॥',
+          'Shubh Vivah (Barat)',
+          null,
+          '9th February 2027',
+          '7:00 PM (Barat Arrival)',
+          ['Bhagwati Garden, Nyay Marg,', 'Ashok Nagar, Prayagraj', '(Near Circuit House)'],
+          null
+        );
+      }
+
+      ctx.globalAlpha = 1;
+    }
+
+    function previewLoop(now) {
+      if (!isRecording) {
+        drawFrame((now - previewStart) / 1000);
+        animFrameId = requestAnimationFrame(previewLoop);
+      }
+    }
+
+    function jumpToSlide(slideIndex) {
+      previewStart = performance.now() - (slideIndex * SLIDE_DURATION + 1.5) * 1000;
+    }
+
+    const weddingVideoPlayer = document.getElementById('weddingVideoPlayer');
+    if (weddingVideoPlayer) {
+      // Keep the website soundtrack from overlapping the music embedded in the video.
+      weddingVideoPlayer.addEventListener('play', () => {
+        siteMusicWasPlayingBeforeVideo = isSitePlaying;
+        if (isSitePlaying) {
+          siteAudioEl.pause();
+          if (siteSynthStop) {
+            siteSynthStop();
+            siteSynthStop = null;
+          }
+          setSiteMusicUI(false);
+        }
+      });
+      weddingVideoPlayer.addEventListener('pause', () => {
+        if (siteMusicWasPlayingBeforeVideo) {
+          siteMusicWasPlayingBeforeVideo = false;
+          startSiteMusic();
+        }
+      });
+      weddingVideoPlayer.addEventListener('ended', () => {
+        if (siteMusicWasPlayingBeforeVideo) {
+          siteMusicWasPlayingBeforeVideo = false;
+          startSiteMusic();
+        }
+      });
+    }
+
+    function openVideoModal() {
+      document.getElementById('videoModal').classList.add('active');
+      const player = document.getElementById('weddingVideoPlayer');
+      if (player) player.load();
+    }
+
+    function closeVideoModal() {
+      document.getElementById('videoModal').classList.remove('active');
+      const player = document.getElementById('weddingVideoPlayer');
+      if (player) player.pause();
+      if (animFrameId) {
+        cancelAnimationFrame(animFrameId);
+        animFrameId = null;
+      }
+    }
+
+    function downloadCardImage() {
+      const link = document.createElement('a');
+      link.download = 'Swatantra-Divyanshi-Wedding-Slide.png';
+      link.href = canvas.toDataURL('image/png');
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      document.getElementById('videoStatus').textContent = 'Current slide saved as PNG image!';
+    }
+
+    // Test the exact instrumental file used by the video before recording.
+    async function testVideoMusic() {
+      const statusEl = document.getElementById('videoStatus');
+      const testBtn = document.getElementById('testVideoMusicBtn');
+      try {
+        if (!videoAudioEl.paused) {
+          videoAudioEl.pause();
+          videoAudioEl.currentTime = 0;
+          testBtn.textContent = 'Test Instrumental Music';
+          statusEl.textContent = 'Instrumental music stopped.';
+          return;
+        }
+        videoAudioEl.pause();
+        document.getElementById('testVideoMusicBtn').textContent = 'Test Instrumental Music';
+        videoAudioEl.muted = false;
+        videoAudioEl.volume = 1;
+        videoAudioEl.currentTime = 0;
+        await videoAudioEl.play();
+        testBtn.textContent = 'Stop Music Test';
+        statusEl.textContent = 'Music test is playing. You should hear the sitar instrumental now.';
+      } catch (err) {
+        testBtn.textContent = 'Test Instrumental Music';
+        statusEl.textContent = 'Music test failed: ' + (err && err.message ? err.message : String(err)) + '. Check that the assets folder is beside index.html.';
+      }
+    }
+
+    // Record the canvas together with an explicit Web Audio MediaStream track.
+    // This avoids browser inconsistencies with HTMLAudioElement.captureStream().
+    async function startVideoExport() {
+      if (isRecording) return;
+
+      const statusEl = document.getElementById('videoStatus');
+      const recordBtn = document.getElementById('recordBtn');
+      const progressWrap = document.getElementById('progressWrap');
+      const progressFill = document.getElementById('progressFill');
+
+      if (typeof MediaRecorder === 'undefined' || !canvas.captureStream || typeof AudioContext === 'undefined' && typeof webkitAudioContext === 'undefined') {
+        statusEl.textContent = 'Video recording is not supported in this browser. Please use the latest desktop Chrome or Edge.';
+        return;
+      }
+
+      const mimeTypes = [
+        'video/webm;codecs=vp8,opus',
+        'video/webm;codecs=vp9,opus',
+        'video/webm'
+      ];
+      const supportedMime = mimeTypes.find(type => MediaRecorder.isTypeSupported(type)) || '';
+
+      try {
+        isRecording = true;
+        recordBtn.disabled = true;
+        recordBtn.textContent = 'Preparing video...';
+        statusEl.textContent = 'Preparing video and instrumental audio...';
+
+        if (animFrameId) {
+          cancelAnimationFrame(animFrameId);
+          animFrameId = null;
+        }
+        if (isSitePlaying) {
+          siteAudioEl.pause();
+          if (siteSynthStop) { siteSynthStop(); siteSynthStop = null; }
+          setSiteMusicUI(false);
+        }
+
+        // Create the Web Audio graph once. It sends the MP3 both to the
+        // computer speakers and to a stream that MediaRecorder can encode.
+        const AudioCtx = window.AudioContext || window.webkitAudioContext;
+        if (!exportAudioContext) {
+          exportAudioContext = new AudioCtx();
+          exportAudioSource = exportAudioContext.createMediaElementSource(videoAudioEl);
+          exportAudioDestination = exportAudioContext.createMediaStreamDestination();
+          exportAudioSource.connect(exportAudioContext.destination);
+          exportAudioSource.connect(exportAudioDestination);
+        }
+        if (exportAudioContext.state !== 'running') await exportAudioContext.resume();
+
+        videoAudioEl.pause();
+        videoAudioEl.muted = false;
+        videoAudioEl.volume = 1;
+        videoAudioEl.currentTime = 0;
+        if (videoAudioEl.readyState < HTMLMediaElement.HAVE_FUTURE_DATA) {
+          await new Promise((resolve, reject) => {
+            const timer = setTimeout(() => { cleanup(); reject(new Error('Timed out loading the instrumental MP3.')); }, 12000);
+            const onReady = () => { cleanup(); resolve(); };
+            const onError = () => { cleanup(); reject(new Error('The instrumental MP3 could not be loaded. Check assets/wedding-video.mp3.')); };
+            const cleanup = () => {
+              clearTimeout(timer);
+              videoAudioEl.removeEventListener('canplay', onReady);
+              videoAudioEl.removeEventListener('error', onError);
+            };
+            videoAudioEl.addEventListener('canplay', onReady, { once: true });
+            videoAudioEl.addEventListener('error', onError, { once: true });
+            videoAudioEl.load();
+          });
+        }
+
+        await videoAudioEl.play();
+        await new Promise(resolve => setTimeout(resolve, 350));
+        if (videoAudioEl.paused || videoAudioEl.readyState < HTMLMediaElement.HAVE_CURRENT_DATA) {
+          throw new Error('Instrumental music did not start. Click the music test once, stop it, then try recording again.');
+        }
+
+        const audioTracks = exportAudioDestination.stream.getAudioTracks();
+        if (!audioTracks.length) throw new Error('The browser did not create an audio recording track.');
+        audioTracks.forEach(track => { track.enabled = true; });
+
+        const videoStream = canvas.captureStream(30);
+        const combinedStream = new MediaStream([
+          ...videoStream.getVideoTracks(),
+          ...audioTracks
+        ]);
+        const recorder = supportedMime
+          ? new MediaRecorder(combinedStream, { mimeType: supportedMime })
+          : new MediaRecorder(combinedStream);
+        const chunks = [];
+        let recordingFailed = false;
+        let recordingError = '';
+
+        recorder.ondataavailable = event => {
+          if (event.data && event.data.size > 0) chunks.push(event.data);
+        };
+        recorder.onerror = event => {
+          recordingFailed = true;
+          recordingError = event.error && event.error.message ? event.error.message : 'Unknown MediaRecorder error';
+          statusEl.textContent = 'Video recording error: ' + recordingError;
+        };
+        recorder.onstop = () => {
+          videoAudioEl.pause();
+          videoAudioEl.currentTime = 0;
+          // Stop only the per-recording canvas tracks. Keep the Web Audio
+          // destination track alive so the user can retry an export if needed.
+          videoStream.getTracks().forEach(track => { if (track.readyState === 'live') track.stop(); });
+
+          isRecording = false;
+          recordBtn.disabled = false;
+          recordBtn.textContent = 'Record & Download Video (45s)';
+          progressFill.style.width = '100%';
+          const blobType = recorder.mimeType || supportedMime || 'video/webm';
+          const blob = new Blob(chunks, { type: blobType });
+          if (recordingFailed || !blob.size) {
+            statusEl.textContent = 'Video file was not created' + (recordingError ? ': ' + recordingError : '. Please try the latest Chrome or Edge.');
+          } else {
+            const url = URL.createObjectURL(blob);
+            const link = document.createElement('a');
+            link.href = url;
+            link.download = 'Swatantra-Divyanshi-Shubh-Vivah-45s.webm';
+            link.style.display = 'none';
+            document.body.appendChild(link);
+            link.click();
+            link.remove();
+            setTimeout(() => URL.revokeObjectURL(url), 120000);
+            statusEl.textContent = 'Video downloaded as WebM with instrumental audio. Open it in Chrome or VLC to check playback.';
+          }
+          previewStart = performance.now();
+          animFrameId = requestAnimationFrame(previewLoop);
+        };
+
+        recordBtn.textContent = 'Recording 45s Video...';
+        progressWrap.style.display = 'block';
+        progressFill.style.width = '0%';
+        statusEl.textContent = 'Recording started. Keep this tab open for 45 seconds. If the exported file is silent, launch this page using START_INVITATION.bat rather than opening index.html directly.';
+        recorder.start(1000);
+
+        const startTime = performance.now();
+        const durationMs = TOTAL_DURATION * 1000;
+        function recordTick(now) {
+          if (!isRecording || recorder.state !== 'recording') return;
+          const elapsedMs = now - startTime;
+          progressFill.style.width = `${Math.min(100, (elapsedMs / durationMs) * 100)}%`;
+          drawFrame(elapsedMs / 1000);
+          if (elapsedMs < durationMs) requestAnimationFrame(recordTick);
+          else recorder.stop();
+        }
+        requestAnimationFrame(recordTick);
+      } catch (err) {
+        isRecording = false;
+        videoAudioEl.pause();
+        recordBtn.disabled = false;
+        recordBtn.textContent = 'Record & Download Video (45s)';
+        statusEl.textContent = 'Video export failed: ' + (err && err.message ? err.message : String(err));
+        if (animFrameId) cancelAnimationFrame(animFrameId);
+        previewStart = performance.now();
+        animFrameId = requestAnimationFrame(previewLoop);
+      }
+    }
+
+  </script>
+</body>
+</html>
